@@ -8,3 +8,6 @@ This board provides the RTCM correction signal to the GPS.  It is not strictly n
 
 ## GPS Antenna: https://www.sparkfun.com/products/14986
 This is a cheapie GPS antenna that I have had good results with.  I know Ublox makes an antenna as well that is supposed to be better, but I have had no issues with this one.  If I wanted to pick up other constellations reliably, such as Galileo, I might have gone for the more expensive Ublox antenna.
+
+## 3D Printed Enclosure:
+I am not very happy with iteration 1, so when I print a better enclosure, I'll put it here.
