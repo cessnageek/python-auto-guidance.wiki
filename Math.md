@@ -1,0 +1,1 @@
+The math behind this isn't too bad.
