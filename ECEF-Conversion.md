@@ -14,7 +14,7 @@ b is the semi-minor axis.
 
 e^2 = 1 - b^2/a^2
 
-I am using the WGS84 ellipsoid for my semi-major and semi-minor axis data.
+**I am using the WGS84 ellipsoid for my semi-major and semi-minor axis data:**
 
 a = 6378137
 
