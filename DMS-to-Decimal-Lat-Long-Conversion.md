@@ -1,0 +1,4 @@
+The u-blox GPS provides coordinates in terms of degrees and minutes in the format DDDMM.MMMMMMM, with adjustable precision.  The first three digits before the decimal point are degrees, the last two digits before the decimal point are minutes, and the arbitrary number of digits after the decimal point are fractional minutes(eg. 0.MMMMMM minutes).
+
+**Latitude/Longitude Conversion**
+If it is a North latitude, we will get the degrees by taking the floor of DDDMM.MMMMMM * 0.01.  Then, we will get the minutes by taking DDDMM.MMMMMM - (degrees * 100).  This should leave us with MM.MMMMMM.  Then, we convert these minutes into degrees by dividing MM.MMMMMM by 60.  Then, we end up with DDD + (MM.MMMMMM/60).  If it is a South latitude, we do -1 * DDD + (-1 * MM.MMMMMM/60).  If it is an East longitude, we do DDD + (MM.MMMMMM/60).  If it is a West longitude, we do -1 * DDD + (-1 * MM.MMMMMM/60).
