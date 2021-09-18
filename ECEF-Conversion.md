@@ -14,6 +14,8 @@ b is the semi-minor axis.
 
 e^2 = 1 - b^2/a^2
 
+The height comes from the NMEA data.  The NMEA data provides an "altitude" variable and a "geoid separation" variable.  Then, height = alt + geoidSep.
+
 **I am using the WGS84 ellipsoid for my semi-major and semi-minor axis data:**
 
 a = 6378137
