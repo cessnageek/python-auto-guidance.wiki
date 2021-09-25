@@ -1,0 +1,1 @@
+The purpose of this function is to calculate the velocity of the GPS receiver projected onto a plane tangent to the WGS84 ellipsoid(defined by inputs a and b) at the current point.  This function has not been tested.  This section might be updated after the function is fully tested.
