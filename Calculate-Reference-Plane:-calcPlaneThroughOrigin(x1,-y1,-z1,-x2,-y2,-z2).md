@@ -1,0 +1,1 @@
+To define a plane through the origin an two points, we simply define the normal vector <v1, v2, v3>, where v1 = (y1 * z2 - z1 * y2), v2 = (z1 * x2 - x1 * z2), v3 = (x1 * y2 - y1 * x2).  In linear algebra terms, the normal vector N = <x1, y1, z1> X <x2, y2, z2).  Note, the vector returned by this function is NOT a unit vector, to save on unnecessary computations.
