@@ -3,3 +3,5 @@ The math behind this is relatively straightforward.  Essentially, we take our la
 [DMS to Decimal Lat Long Conversion](https://github.com/cessnageek/python-auto-guidance/wiki/DMS-to-Decimal-Lat-Long-Conversion)
 
 [ECEF Conversion](https://github.com/cessnageek/python-auto-guidance/wiki/ECEF-Conversion)
+
+[Distance Calculation: calcDist(x, y, z, v1, v2, v3)](https://github.com/cessnageek/python-auto-guidance/wiki/Distance-Calculation:-calcDist(x,-y,-z,-v1,-v2,-v3))
