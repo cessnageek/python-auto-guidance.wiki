@@ -1,0 +1,3 @@
+The function calcDist(x,y,z,v1,v2,v3) calculates the distance from a plane defined by <v1, v2, v3> to the point defined by (x, y, z).  Note:  This function only works for planes defined through the origin of the coordinate system that (x, y, z) is defined in.
+
+The distance formula used is -(x * v1 + y * v2 + z * v3)/(sqrt(v1^2 + v2^2 + v3^2).  In linear algebra terms, this is <x, y, z> . <v1, v2, v3> / |<v1, v2, v3|>.  In words, the dot product of the position vector and the normal vector, divided by the length of the normal vector.  This is equivalent to the magnitude of the projection of <x, y, z> onto <v1, v2, v3>, which makes sense.  See this website for the projection formula: https://onlinemschool.com/math/library/vector/projection/
