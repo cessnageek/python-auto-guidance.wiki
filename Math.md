@@ -5,3 +5,5 @@ The math behind this is relatively straightforward.  Essentially, we take our la
 [ECEF Conversion](https://github.com/cessnageek/python-auto-guidance/wiki/ECEF-Conversion)
 
 [Distance Calculation: calcDist(x, y, z, v1, v2, v3)](https://github.com/cessnageek/python-auto-guidance/wiki/Distance-Calculation:-calcDist(x,-y,-z,-v1,-v2,-v3))
+
+[Calculate Reference Plane: calcPlaneThroughOrigin(x1, y1, z1, x2, y2, z2)](https://github.com/cessnageek/python-auto-guidance/wiki/Calculate-Reference-Plane:-calcPlaneThroughOrigin(x1,-y1,-z1,-x2,-y2,-z2))
